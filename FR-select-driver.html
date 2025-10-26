@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Wave - Select Preferred Driver</title>
+    <link rel="stylesheet" href="FR-select-driver.css">
+</head>
+<body>
+    <div class="phone-frame">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <span>23:11</span>
+            <div class="icons">
+                <span>📶</span>
+                <span>📡</span>
+                <span>🔋</span>
+            </div>
+        </div>
+
+        <!-- Header -->
+        <div class="header">
+            <button class="back-button" onclick="goBack()">←</button>
+            <h1 class="header-title">Select Preferred Driver</h1>
+        </div>
+
+        <!-- Map Container -->
+        <div class="map-container">
+            <img src="map.png" alt="Map" class="map-image">
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+            <!-- Driver Grid -->
+            <div class="driver-grid">
+                <div class="driver-card" onclick="selectDriver(1, this)">
+                    <div class="driver-avatar">👤</div>
+                    <div class="driver-name">User 1</div>
+                    <div class="driver-rating">4.2 ⭐</div>
+                    <div class="driver-badge first-travels">🌟 1st Travels</div>
+                    <button class="select-btn">Select</button>
+                </div>
+
+                <div class="driver-card" onclick="selectDriver(2, this)">
+                    <div class="driver-avatar">👤</div>
+                    <div class="driver-name">User 2</div>
+                    <div class="driver-rating">4.0 ⭐</div>
+                    <div class="driver-badge vip">💎 Verified</div>
+                    <button class="select-btn">Select</button>
+                </div>
+
+                <div class="driver-card" onclick="selectDriver(3, this)">
+                    <div class="driver-avatar">👤</div>
+                    <div class="driver-name">User 3</div>
+                    <div class="driver-rating">4.2 ⭐</div>
+                    <div class="driver-badge first-travels">🌟 1st Travels</div>
+                    <button class="select-btn">Select</button>
+                </div>
+
+                <div class="driver-card" onclick="selectDriver(4, this)">
+                    <div class="driver-avatar">👤</div>
+                    <div class="driver-name">User 4</div>
+                    <div class="driver-rating">4.9 ⭐</div>
+                    <div class="driver-badge vip">💎 VIP</div>
+                    <button class="select-btn">Select</button>
+                </div>
+
+                <div class="driver-card" onclick="selectDriver(5, this)">
+                    <div class="driver-avatar">👤</div>
+                    <div class="driver-name">User 5</div>
+                    <div class="driver-rating">4.7 ⭐</div>
+                    <div class="driver-badge vip">💎 VIP</div>
+                    <button class="select-btn">Select</button>
+                </div>
+
+                <div class="driver-card" onclick="selectDriver(6, this)">
+                    <div class="driver-avatar">👤</div>
+                    <div class="driver-name">User 6</div>
+                    <div class="driver-rating">4.9 ⭐</div>
+                    <div class="driver-badge vip">💎 Verified</div>
+                    <button class="select-btn">Select</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Navigation -->
+        <div class="bottom-nav">
+            <div class="nav-item active">
+                <div class="nav-icon">🏠</div>
+                <div class="nav-label">Home</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('reward')">
+                <div class="nav-icon">🎁</div>
+                <div class="nav-label">Reward</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('leaderboard')">
+                <div class="nav-icon">🏆</div>
+                <div class="nav-label">Leaderboard</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('social')">
+                <div class="nav-icon">🌐</div>
+                <div class="nav-label">Chat</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('profile')">
+                <div class="nav-icon">👤</div>
+                <div class="nav-label">Profile</div>
+            </div>
+        </div>
+
+        <div class="home-indicator"></div>
+    </div>
+
+    <script src="FR-select-driver.js"></script>
+</body>
+</html>

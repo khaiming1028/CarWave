@@ -1,0 +1,138 @@
+/* Variables assumed to be defined/overridden in the main home.css */
+:root {
+    --phone-frame-bg: #f9f3eb;
+    --card-background: #fff;
+    --primary-text: #000;
+    --secondary-text: #4e4e4e;
+    --border-color: #f0f0f0;
+    --ride-icon-bg: #ddd; /* Light gray background for the car icon */
+    --ride-points-color: #34c759; /* Green for positive points/amounts */
+}
+
+/* This is the key for consistent sizing.
+  It uses the same padding as the Profile page 
+  (20px on sides and bottom, 0 on top because the header handles its own padding).
+*/
+.ride-history-content {
+    background-color: transparent; /* Allows the --phone-frame-bg to show through */
+    padding: 0 20px 20px; 
+}
+
+/* Custom Header for sub-pages */
+.app-header {
+    background: var(--phone-frame-bg);
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    border-bottom: 1px solid var(--border-color); 
+}
+
+.back-btn {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+    color: var(--primary-text);
+    text-decoration: none;
+}
+
+.header-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--primary-text);
+}
+
+/* Ride List Styling */
+.ride-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px 0 0; /* Adds space between the header and the first card */
+}
+
+.ride-card {
+    display: flex;
+    background: var(--card-background);
+    border-radius: 10px;
+    padding: 15px;
+    align-items: center;
+    /* Use the same shadow as home.css cards */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); 
+    border: 1px solid var(--border-color); 
+}
+
+.ride-icon-area {
+    background-color: var(--ride-icon-bg);
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.ride-icon {
+    font-size: 18px;
+    color: var(--primary-text);
+}
+
+.ride-details {
+    flex-grow: 1;
+    margin-right: 15px;
+}
+
+.ride-route {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--primary-text);
+    margin-bottom: 2px;
+}
+
+.ride-date-time {
+    font-size: 12px;
+    color: var(--secondary-text);
+}
+
+.ride-summary {
+    text-align: right;
+    flex-shrink: 0;
+}
+
+.ride-price {
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--primary-text);
+}
+
+.ride-points {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--ride-points-color);
+}
+
+/* View More Section */
+.view-more-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 0; /* Padding is handled by the parent .ride-history-content */
+    margin-top: 40px; 
+    color: var(--primary-text);
+    cursor: pointer;
+}
+
+.view-more-text {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.view-more-arrow {
+    font-size: 20px;
+}
+

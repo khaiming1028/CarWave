@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Wave - Driver is on the way</title>
+    <link rel="stylesheet" href="FR-driver-en-route.css"> 
+</head>
+<body>
+    <div class="phone-frame">
+        <div class="status-bar">
+            <span>23:11</span>
+            <div class="icons">
+                <span>📶</span>
+                <span>📡</span>
+                <span>🔋</span>
+            </div>
+        </div>
+        
+        <div class="map-container">
+            <img src="map.png" alt="Map with car and destination" class="map-image"> 
+        </div>
+
+        <div class="driver-status-section">
+            <div class="status-header">
+                <h2>Driver is on the way</h2>
+                <div class="eta">5 min</div>
+            </div>
+            <div class="status-subheader">
+                Making 1 stop first
+            </div>
+
+            <div class="driver-car-info">
+                <div class="driver-details">
+                    <div class="driver-avatar-combo">
+                        <div class="driver-avatar">👤</div>
+                        <div class="car-icon-overlay">🚗</div>
+                    </div>
+                    <div class="driver-name-rating">
+                        User 2 &bull; 4.9⭐
+                    </div>
+                </div>
+                <div class="car-license-details">
+                    <div class="license-plate">PPP 1111</div>
+                    <div class="car-model">Honda City</div>
+                </div>
+            </div>
+
+            <div class="contact-section">
+                <div class="chat-input" onclick="goToChat()">Chat with your driver</div>
+                <button class="call-button" onclick="callDriver()">📞</button>
+            </div>
+            
+            <div class="ad-section">
+                <h3>Check this out before arriving</h3>
+                <div class="ad-banners">
+                    <div class="ad-banner ad1">
+                        <div style="padding: 10px; color: white; background: rgba(0,0,0,0.3);">COSMETICS CREAM</div>
+                    </div>
+                    <div class="ad-banner ad2">
+                        <div style="padding: 10px; color: white; background: rgba(0,0,0,0.3);">HOT & FRESH BURGER</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="bottom-nav">
+            <div class="nav-item active">
+                <div class="nav-icon">🏠</div>
+                <div class="nav-label">Home</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('reward')">
+                <div class="nav-icon">🎁</div>
+                <div class="nav-label">Reward</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('leaderboard')">
+                <div class="nav-icon">🏆</div>
+                <div class="nav-label">Leaderboard</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('social')">
+                <div class="nav-icon">🌐</div>
+                <div class="nav-label">Chat</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('profile')">
+                <div class="nav-icon">👤</div>
+                <div class="nav-label">Profile</div>
+            </div>
+        </div>
+
+        <div class="home-indicator"></div>
+    </div>
+    
+    <script src="FR-driver-en-route.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Wave - Home</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <div class="phone-frame">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <span>23:11</span>
+            <div class="icons">
+                <span>📶</span>
+                <span>📡</span>
+                <span>🔋</span>
+            </div>
+        </div>
+
+        <!-- Location Header -->
+        <div class="location-header">
+            <div class="location-icon">📍</div>
+            <div class="location-text">
+                <div class="location-label">Your Location</div>
+                <div class="location-address">1180 Jalan Low Yat, Mount Pleasure, Batu Feringghi</div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <h1 class="welcome-title">WELCOME</h1>
+
+            <!-- User/Driver Toggle -->
+            <div class="toggle-section">
+                <div class="toggle-icon">🚗</div>
+                <label class="toggle-switch">
+                    <input type="checkbox" id="userDriverToggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <!-- User/Driver Label -->
+            <div class="user-label">USER</div>
+
+            <!-- Logo Card -->
+            <div class="logo-card">
+                <div class="logo">CAR WAVE</div>
+                
+                <!-- Action Buttons -->
+                <div class="action-buttons">
+                    <button class="btn btn-offer" onclick="offerRide()">
+                        <span class="btn-icon">🚗</span>
+                        Offer Ride
+                    </button>
+                    <button class="btn btn-find" onclick="findRide()">
+                        <span class="btn-icon">🔍</span>
+                        Find Ride
+                    </button>
+                </div>
+            </div>
+
+            <!-- Recent Transactions -->
+          <div class="transactions-section">
+                <div class="transactions-header">
+                    <span class="transactions-title">Recent Transaction</span>
+                    <button class="wallet-badge" onclick="openWallet()">Wallet</button>
+                </div>
+                <div class="transaction-list">
+                    <div class="transaction-item">
+                        <span class="transaction-label">Ride Payment</span>
+                        <span class="transaction-amount">-RM15</span>
+                    </div>
+                    <div class="transaction-item">
+                        <span class="transaction-label">Top Up</span>
+                        <span class="transaction-amount positive">+RM15</span>
+                    </div>
+                    <div class="transaction-item">
+                        <span class="transaction-label">Ride Payment</span>
+                        <span class="transaction-amount">-RM5</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Navigation -->
+        <div class="bottom-nav">
+            <div class="nav-item active">
+                <div class="nav-icon">🏠</div>
+                <div class="nav-label">Home</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('reward')">
+                <div class="nav-icon">🎁</div>
+                <div class="nav-label">Reward</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('leaderboard')">
+                <div class="nav-icon">🏆</div>
+                <div class="nav-label">Leaderboard</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('social')">
+                <div class="nav-icon">🌐</div>
+                <div class="nav-label">Chat</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('profile')">
+                <div class="nav-icon">👤</div>
+                <div class="nav-label">Profile</div>
+            </div>
+        </div>
+
+        <div class="home-indicator"></div>
+    </div>
+
+    <script src="home.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Wave - Rate Your Ride</title>
+    <link rel="stylesheet" href="FR-rating-page.css">
+</head>
+
+<body>
+    <div class="phone-frame">
+        <div class="status-bar">
+            <span>23:11</span>
+            <div class="icons"><span>📶</span><span>📡</span><span>🔋</span></div>
+        </div>
+
+        <div class="header">
+            <button class="close-button" onclick="closeRating()">✕</button>
+            <span></span>
+        </div>
+
+        <div class="content">
+            <div class="driver-avatar">👤</div>
+            <h2>How was your ride?</h2>
+            <div class="rating-prompt">Help us improve your experience by rating this ride</div>
+
+            <div class="star-rating" id="ratingStars">
+                <span class="star" data-value="1">★</span>
+                <span class="star" data-value="2">★</span>
+                <span class="star" data-value="3">★</span>
+                <span class="star" data-value="4">★</span>
+                <span class="star" data-value="5">★</span>
+            </div>
+
+            <div class="compliment-label">Enjoyed the ride? Compliment your driver</div>
+
+            <textarea class="comment-box" placeholder="Share your compliments"></textarea>
+
+            <div class="checkbox-item">
+                <input type="checkbox" id="safeArrival" name="safeArrival">
+                <label for="safeArrival">I have reached the destination safely.</label>
+            </div>
+            <div class="checkbox-item">
+                <input type="checkbox" id="belongings" name="belongings">
+                <label for="belongings">I have collected all my belongings.</label>
+            </div>
+            <div class="checkbox-item">...</div>
+
+            <button class="submit-btn" onclick="submitRating()">Submit</button>
+        </div>
+
+        <div class="bottom-nav">
+            <div class="nav-item active">
+                <div class="nav-icon">🏠</div>
+                <div class="nav-label">Home</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('reward')">
+                <div class="nav-icon">🎁</div>
+                <div class="nav-label">Reward</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('leaderboard')">
+                <div class="nav-icon">🏆</div>
+                <div class="nav-label">Leaderboard</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('social')">
+                <div class="nav-icon">🌐</div>
+                <div class="nav-label">Chat</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('profile')">
+                <div class="nav-icon">👤</div>
+                <div class="nav-label">Profile</div>
+            </div>
+        </div>
+
+        <div class="home-indicator"></div>
+    </div>
+
+    <script>
+        let currentRating = 5;
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const stars = document.querySelectorAll('#ratingStars .star');
+            stars.forEach(star => {
+                star.addEventListener('click', () => {
+                    const value = parseInt(star.getAttribute('data-value'));
+                    setRating(value);
+                });
+            });
+            setRating(currentRating);
+        });
+
+        function setRating(value) {
+            currentRating = value;
+            const stars = document.querySelectorAll('#ratingStars .star');
+            stars.forEach(star => {
+                const starValue = parseInt(star.getAttribute('data-value'));
+                if (starValue <= value) {
+                    star.style.color = '#ffc107';
+                } else {
+                    star.style.color = '#ccc';
+                }
+            });
+            console.log("Current Rating:", currentRating);
+        }
+
+        function submitRating() {
+            // Logic to send rating data to the server
+            window.location.href = 'thankyou.html';
+        }
+
+        function closeRating() {
+            window.location.href = 'home.html';
+        }
+
+        function navigateTo(page) {
+            console.log('Navigating to:', page);
+        }
+    </script>
+</body>
+
+</html>

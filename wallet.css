@@ -1,0 +1,293 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.phone-frame {
+    width: 100%;
+    max-width: 375px;
+    background: #f9f3eb;
+    border-radius: 30px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    overflow: hidden;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.status-bar {
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.icons {
+    display: flex;
+    gap: 5px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+    background: #f9f3eb;
+}
+
+.back-btn {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 5px;
+    color: #000;
+}
+
+.back-icon {
+    display: block;
+    font-weight: bold;
+}
+
+.page-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #000;
+}
+
+.header-spacer {
+    width: 34px;
+}
+
+.balance-section {
+    background: white;
+    margin: 0 20px 20px;
+    padding: 25px 20px;
+    border-radius: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.balance-label {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.balance-amount {
+    font-size: 32px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 20px;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.btn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: transform 0.2s;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.btn-transfer {
+    background: #000;
+    color: white;
+}
+
+.btn-add {
+    background: #000;
+    color: white;
+}
+
+.btn-icon {
+    font-size: 16px;
+}
+
+.transaction-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px 15px;
+}
+
+.transaction-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #000;
+}
+
+.view-all-btn {
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    color: #000;
+    padding: 5px;
+}
+
+.arrow {
+    font-weight: bold;
+}
+
+.transaction-list {
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.transaction-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.transaction-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.car-icon {
+    background: #f0f0f0;
+}
+
+.wallet-icon {
+    background: #e8f5e9;
+}
+
+.transaction-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.transaction-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 4px;
+    line-height: 1.3;
+}
+
+.transaction-date {
+    font-size: 11px;
+    color: #999;
+}
+
+.transaction-right {
+    text-align: right;
+    flex-shrink: 0;
+}
+
+.transaction-amount {
+    font-size: 14px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 2px;
+}
+
+.transaction-amount.positive {
+    color: #4caf50;
+}
+
+.transaction-points {
+    font-size: 11px;
+    color: #ff9500;
+    font-weight: 600;
+}
+
+.bottom-nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: white;
+    padding: 12px 0 8px;
+    border-top: 1px solid #e0e0e0;
+    margin-top: 15px;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+    position: relative;
+}
+
+.nav-item:active {
+    opacity: 0.6;
+}
+
+.nav-item.active::after {
+    content: '';
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 30px;
+    height: 3px;
+    background: #000;
+    border-radius: 2px;
+}
+
+.nav-icon {
+    font-size: 22px;
+}
+
+.nav-label {
+    font-size: 10px;
+    color: #666;
+    font-weight: 500;
+}
+
+.nav-item.active .nav-label {
+    color: #000;
+    font-weight: 600;
+}
+
+.home-indicator {
+    width: 134px;
+    height: 5px;
+    background-color: #000;
+    border-radius: 100px;
+    margin: 12px auto 0;
+}

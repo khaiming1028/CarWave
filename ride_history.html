@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ride History</title>
+    <!-- Link to your main stylesheet (for phone-frame, bottom-nav, etc.) -->
+    <link rel="stylesheet" href="home.css"> 
+    <!-- Link to the specific styles for this page -->
+    <link rel="stylesheet" href="ride_history.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="phone-frame">
+        <!-- Status Bar (Consistent with Home Page) -->
+        <div class="status-bar">
+            <span>9:41</span>
+            <div class="icons">
+                <span>📶</span>
+                <span>📡</span>
+                <span>🔋</span>
+            </div>
+        </div>
+
+        <!-- Custom App Header for this page -->
+        <div class="app-header">
+            <a href="#" class="back-btn" onclick="history.back()">
+                <i class="fas fa-arrow-left"></i>
+            </a>
+            <h1 class="header-title">Ride History</h1>
+        </div>
+
+        <!-- Main Content Area (Padding is controlled in ride_history.css) -->
+        <div class="main-content ride-history-content">
+            
+            <!-- Ride History List -->
+            <section class="ride-list">
+                
+                <!-- Ride Item 1 -->
+                <div class="ride-card">
+                    <div class="ride-icon-area">
+                        <i class="fas fa-shuttle-van ride-icon"></i>
+                    </div>
+                    <div class="ride-details">
+                        <div class="ride-route">Queensbay Mall to INTI Internatonal College Pe...</div>
+                        <div class="ride-date-time">4 Jun 2025, 02:07PM</div>
+                    </div>
+                    <div class="ride-summary">
+                        <div class="ride-price">RM3.00</div>
+                        <div class="ride-points">+6 points</div>
+                    </div>
+                </div>
+
+                <!-- Ride Item 2 -->
+                <div class="ride-card">
+                    <div class="ride-icon-area">
+                        <i class="fas fa-shuttle-van ride-icon"></i>
+                    </div>
+                    <div class="ride-details">
+                        <div class="ride-route">Setia SPICE to KFC Sungai Dua</div>
+                        <div class="ride-date-time">1 Jun 2025, 12:38PM</div>
+                    </div>
+                    <div class="ride-summary">
+                        <div class="ride-price">RM6.00</div>
+                        <div class="ride-points">+12 points</div>
+                    </div>
+                </div>
+
+            </section>
+            
+            <!-- View More Link -->
+            <!-- <div class="view-more-section">
+                <span class="view-more-text">View History</span>
+                <i class="fas fa-arrow-right view-more-arrow"></i>
+            </div> -->
+            
+        </div>
+
+        <!-- Bottom Navigation (Consistent with Home Page) -->
+        <div class="bottom-nav">
+            <div class="nav-item" onclick="navigateTo('home')">
+                <div class="nav-icon">🏠</div>
+                <div class="nav-label">Home</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('reward')">
+                <div class="nav-icon">🎁</div>
+                <div class="nav-label">Reward</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('leaderboard')">
+                <div class="nav-icon">🏆</div>
+                <div class="nav-label">Leaderboard</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('social')">
+                <div class="nav-icon">🌐</div>
+                <div class="nav-label">Chat</div>
+            </div>
+            <!-- Set Profile as active, since this is part of the profile flow -->
+            <div class="nav-item active" onclick="navigateTo('profile')">
+                <div class="nav-icon">👤</div>
+                <div class="nav-label">Profile</div>
+            </div>
+        </div>
+
+        <!-- Home Indicator (Consistent with Home Page) -->
+        <div class="home-indicator"></div>
+    </div>
+
+    <!-- Script for navigation -->
+    <script src="ride_history.js"></script>
+</body>
+</html>
+

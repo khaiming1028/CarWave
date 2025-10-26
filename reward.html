@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rewards - Redeem</title>
+    <link rel="stylesheet" href="home.css"> 
+    <link rel="stylesheet" href="rewards.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="phone-frame">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <span>23:11</span>
+            <div class="icons">
+                <span>📶</span>
+                <span>📡</span>
+                <span>🔋</span>
+            </div>
+        </div>
+
+        <!-- App Header -->
+        <div class="app-header rewards-header">
+            <h1 class="header-title">Rewards</h1>
+        </div>
+
+        <!-- Main Content Area -->
+        <div class="main-content rewards-content">
+            
+            <!-- Tab Navigation -->
+            <nav class="rewards-tab-nav">
+                <a href="rewards-tasks.html" class="tab-item">Tasks</a>
+                <a href="rewards-main.html" class="tab-item active">Rewards</a>
+            </nav>
+
+            <!-- Content List: Rewards -->
+            <section class="rewards-list">
+                <!-- Reward 1: CarWave Points -->
+                <div class="item-card">
+                    <div class="item-icon-area reward-points">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-title">CarWave Points</div>
+                    </div>
+                    <span class="points-total">1000</span>
+                </div>
+                
+                <!-- Reward 2: Petrol A -->
+                <div class="item-card">
+                    <div class="item-icon-area reward-petrol">
+                        <i class="fas fa-gas-pump"></i>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-title">Petrol A</div>
+                        <div class="item-subtitle">RM 5 Petrol Voucher</div>
+                        <div class="item-cost">
+                            <i class="fas fa-ticket-alt"></i> 500 pts Required
+                        </div>
+                    </div>
+                    <button class="redeem-btn">Redeem</button>
+                </div>
+                
+                <!-- Reward 3: Fast Food A -->
+                <div class="item-card">
+                    <div class="item-icon-area reward-food">
+                        <i class="fas fa-hamburger"></i>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-title">Fast Food A</div>
+                        <div class="item-subtitle">RM 5 Fast Food Voucher</div>
+                        <div class="item-cost">
+                            <i class="fas fa-ticket-alt"></i> 600 pts Required
+                        </div>
+                    </div>
+                    <button class="redeem-btn">Redeem</button>
+                </div>
+                
+                <!-- Reward 4: Wallet Voucher (Disabled) -->
+                <div class="item-card">
+                    <div class="item-icon-area reward-wallet">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-title">Wallet Voucher</div>
+                        <div class="item-subtitle">RM 5</div>
+                        <div class="item-cost">
+                            <i class="fas fa-ticket-alt"></i> 1000 pts Required
+                        </div>
+                    </div>
+                    <button class="redeem-btn" disabled>Redeem</button>
+                </div>
+            </section>
+        </div>
+
+        <!-- Bottom Navigation (FIXED: Reverted to Emojis) -->
+        <div class="bottom-nav">
+            <div class="nav-item" onclick="navigateTo('home')">
+                <div class="nav-icon">🏠</div>
+                <div class="nav-label">Home</div>
+            </div>
+            <div class="nav-item active" onclick="navigateTo('rewards')">
+                <div class="nav-icon">🎁</div>
+                <div class="nav-label">Reward</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('leaderboard')">
+                <div class="nav-icon">🏆</div>
+                <div class="nav-label">Leaderboard</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('social')">
+                <div class="nav-icon">🌐</div>
+                <div class="nav-label">Chat</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('profile')">
+                <div class="nav-icon">👤</div>
+                <div class="nav-label">Profile</div>
+            </div>
+        </div>
+
+        <div class="home-indicator"></div>
+    </div>
+
+    <script src="rewards.js"></script>
+</body>
+</html>
+

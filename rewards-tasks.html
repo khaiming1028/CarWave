@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rewards - Tasks</title>
+    <!-- Base styles (phone frame, bottom nav) -->
+    <link rel="stylesheet" href="home.css"> 
+    <!-- Rewards page specific styles -->
+    <link rel="stylesheet" href="rewards.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="phone-frame">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <span>23:11</span>
+            <div class="icons">
+                <span>📶</span>
+                <span>📡</span>
+                <span>🔋</span>
+            </div>
+        </div>
+
+        <!-- App Header -->
+        <div class="app-header rewards-header">
+            <h1 class="header-title">Rewards</h1>
+        </div>
+
+        <!-- Main Content Area -->
+        <div class="main-content rewards-content">
+            
+            <!-- Tab Navigation -->
+            <nav class="rewards-tab-nav">
+                <a href="rewards-tasks.html" class="tab-item active">Tasks</a>
+                <a href="reward.html" class="tab-item">Rewards</a>
+            </nav>
+
+            <!-- Content List: Tasks -->
+            <section class="rewards-list">
+                <!-- Task 1: Complete 10 carpool ride -->
+                <div class="item-card">
+                    <div class="item-icon-area task-complete">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-title">Complete 10 carpool ride</div>
+                        <div class="item-subtitle">
+                            <i class="fas fa-ticket-alt"></i> 10pts
+                        </div>
+                    </div>
+                    <button class="claim-btn">Claim</button>
+                </div>
+                
+                <!-- Task 2: On-time Pickup -->
+                <div class="item-card">
+                    <div class="item-icon-area task-complete">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-title">On-time Pickup</div>
+                        <div class="item-subtitle">
+                            <i class="fas fa-ticket-alt"></i> 5pts
+                        </div>
+                    </div>
+                    <button class="claim-btn">Claim</button>
+                </div>
+                
+                <!-- Task 3: Leave a Rating -->
+                <div class="item-card">
+                    <div class="item-icon-area task-pending">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-title">Leave a Rating</div>
+                        <div class="item-subtitle">
+                            <i class="fas fa-ticket-alt"></i> 1pts
+                        </div>
+                    </div>
+                    <button class="options-btn">
+                        <i class="fas fa-ellipsis-h"></i>
+                    </button>
+                </div>
+            </section>
+        </div>
+
+        <!-- Bottom Navigation (FIXED: Reverted to Emojis) -->
+        <div class="bottom-nav">
+            <div class="nav-item" onclick="navigateTo('home')">
+                <div class="nav-icon">🏠</div>
+                <div class="nav-label">Home</div>
+            </div>
+            <div class="nav-item active" onclick="navigateTo('rewards')">
+                <div class="nav-icon">🎁</div>
+                <div class="nav-label">Reward</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('leaderboard')">
+                <div class="nav-icon">🏆</div>
+                <div class="nav-label">Leaderboard</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('social')">
+                <div class="nav-icon">🌐</div>
+                <div class="nav-label">Chat</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('profile')">
+                <div class="nav-icon">👤</div>
+                <div class="nav-label">Profile</div>
+            </div>
+        </div>
+
+        <div class="home-indicator"></div>
+    </div>
+
+    <script src="rewards.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Wave - Booking Confirmation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background-color: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .phone-frame {
+            width: 100%;
+            max-width: 375px;
+            height: 812px;
+            background: white;
+            border-radius: 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .status-bar {
+            padding: 12px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 14px;
+            font-weight: 600;
+            background: white;
+            z-index: 10;
+        }
+
+        .icons {
+            display: flex;
+            gap: 5px;
+        }
+
+        .header {
+            background: white;
+            padding: 15px 20px 10px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            z-index: 10;
+            position: relative;
+        }
+
+        .back-button {
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        .header-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #000;
+        }
+
+        .driver-strip {
+            display: flex;
+            align-items: center;
+            padding: 10px 20px;
+            gap: 15px;
+            background: white;
+            border-bottom: 1px solid #eee;
+            position: relative;
+            z-index: 5;
+        }
+
+        .car-details-box {
+            flex-grow: 1;
+        }
+
+        .license-plate {
+            font-size: 18px;
+            font-weight: 700;
+            color: #333;
+        }
+
+        .car-model-driver {
+            font-size: 14px;
+            color: #666;
+            font-weight: 500;
+        }
+
+        .driver-avatar-circle {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: #999;
+            border: 2px solid #ff9500;
+        }
+
+
+        .map-container {
+            width: 100%;
+            height: 350px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .map-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .payment-section {
+            padding: 15px 20px;
+            background: white;
+            flex-grow: 1;
+        }
+
+        .payment-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+            cursor: pointer;
+        }
+
+        .payment-item:last-of-type {
+            border-bottom: none;
+        }
+
+        .payment-details {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .payment-icon {
+            font-size: 20px;
+            width: 30px;
+            text-align: center;
+        }
+
+        .payment-label {
+            font-size: 16px;
+            font-weight: 500;
+            color: #333;
+        }
+
+        .payment-value {
+            font-size: 14px;
+            color: #000;
+            font-weight: 600;
+        }
+
+        .arrow-icon {
+            color: #999;
+            font-weight: 700;
+        }
+
+        .confirm-btn-container {
+            padding: 20px 20px 10px;
+            background: white;
+        }
+
+        .confirm-btn {
+            width: 100%;
+            padding: 15px;
+            background: #ff9500;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .confirm-btn:hover {
+            background: #e58700;
+        }
+
+        .bottom-nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background: white;
+            padding: 12px 0 8px;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .nav-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+
+        .nav-icon {
+            font-size: 22px;
+        }
+
+        .nav-label {
+            font-size: 10px;
+            color: #666;
+            font-weight: 500;
+        }
+
+        .nav-item.active .nav-label {
+            color: #000;
+            font-weight: 600;
+        }
+
+        .home-indicator {
+            width: 134px;
+            height: 5px;
+            background-color: #000;
+            border-radius: 100px;
+            margin: 12px auto 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="phone-frame">
+        <div class="status-bar">
+            <span>23:11</span>
+            <div class="icons">
+                <span>📶</span>
+                <span>📡</span>
+                <span>🔋</span>
+            </div>
+        </div>
+
+        <div class="header">
+            <button class="back-button" onclick="goBack()">←</button>
+            <h1 class="header-title">Booking Confirmation</h1>
+        </div>
+
+        <div class="driver-strip">
+            <div class="driver-avatar-circle">👤</div>
+            <div class="car-details-box">
+                <div class="license-plate">PPP 1111</div>
+                <div class="car-model-driver">User 2 &bull; 4.9 ⭐ &bull; HONDA CITY</div>
+            </div>
+        </div>
+
+        <div class="map-container">
+            <img src="map.png" alt="Map" class="map-image">
+        </div>
+
+        <div class="payment-section">
+            <div class="payment-item" onclick="selectPayment('Cash')">
+                <div class="payment-details">
+                    <div class="payment-icon">💵</div>
+                    <div class="payment-label">Cash</div>
+                </div>
+                <div class="payment-value">RM 3.00 &nbsp; <span class="arrow-icon">></span></div>
+            </div>
+
+            <div class="payment-item" onclick="selectPayment('Points')">
+                <div class="payment-details">
+                    <div class="payment-icon">🪙</div>
+                    <div class="payment-label">Points</div>
+                </div>
+                <div class="payment-value">22 pts &nbsp; <span class="arrow-icon">></span></div>
+            </div>
+        </div>
+
+        <div class="confirm-btn-container">
+            <button class="confirm-btn" onclick="confirmBooking()">Confirm Book Ride</button>
+        </div>
+
+
+        <div class="bottom-nav">
+            <div class="nav-item active">
+                <div class="nav-icon">🏠</div>
+                <div class="nav-label">Home</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('reward')">
+                <div class="nav-icon">🎁</div>
+                <div class="nav-label">Reward</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('leaderboard')">
+                <div class="nav-icon">🏆</div>
+                <div class="nav-label">Leaderboard</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('social')">
+                <div class="nav-icon">🌐</div>
+                <div class="nav-label">Chat</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('profile')">
+                <div class="nav-icon">👤</div>
+                <div class="nav-label">Profile</div>
+            </div>
+        </div>
+
+        <div class="home-indicator"></div>
+    </div>
+
+    <script>
+        let selectedPaymentMethod = 'Cash'; // Default selection
+
+        function goBack() {
+            // Navigates back to the pre-booking screen
+            history.back();
+        }
+
+        function selectPayment(method) {
+            if (method === 'Cash') {
+                // Navigate to the Payment Details page (left image)
+                window.location.href = 'FR-payment-details.html';
+            } else if (method === 'Points') {
+                // Navigate to the Point Details page (right image)
+                window.location.href = 'FR-point-details.html';
+            }
+            // You no longer need the 'selectedPaymentMethod' variable if these pages handle selection.
+        }
+
+        function confirmBooking() {
+            if (!selectedPaymentMethod) {
+                alert("Please select a payment method.");
+                return;
+            }
+            // Logic to finalize the booking: send data (Driver ID, payment method, ride details) to the server.
+            console.log(`Booking confirmed using: ${selectedPaymentMethod}. Driver ID: [Selected Driver]`);
+            alert("Booking Confirmed! Waiting for Driver to arrive.");
+            window.location.href = 'FR-driver-en-route.html';
+        }
+
+        function navigateTo(page) {
+            console.log('Navigating to:', page);
+        }
+    </script>
+</body>
+
+</html>

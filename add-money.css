@@ -1,0 +1,109 @@
+/* add-money.css */
+
+/* --- Layout and Structure --- */
+.form-container {
+    padding: 20px;
+    background: #f9f3eb;
+}
+
+.input-group {
+    margin-bottom: 25px;
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* --- Input Field --- */
+.input-group label {
+    display: block;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.amount-input {
+    width: 100%;
+    border: none;
+    font-size: 36px;
+    font-weight: 700;
+    color: #000;
+    outline: none;
+    padding: 5px 0;
+}
+
+/* --- Quick Amounts --- */
+.quick-amounts {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.quick-btn {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.quick-btn:hover {
+    background: #f0f0f0;
+}
+
+.quick-btn.selected {
+    background: #000;
+    color: white;
+    border-color: #000;
+}
+
+/* --- Payment Method List --- */
+.payment-method {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+.payment-method:last-child {
+    border-bottom: none;
+}
+
+.payment-details {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.method-icon {
+    font-size: 24px;
+}
+
+.method-name {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* --- Continue Button --- */
+.continue-btn {
+    width: 100%;
+    padding: 18px;
+    border: none;
+    border-radius: 15px;
+    background: #ff9500;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-top: 30px;
+}
+
+.continue-btn:active {
+    background: #e68600;
+}

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat - User 2</title>
+    <!-- Base styles (phone frame, status bar, flex layout) -->
+    <link rel="stylesheet" href="home.css"> 
+    <!-- Custom CSS for this page -->
+    <link rel="stylesheet" href="chat.css">
+    <!-- Font Awesome for functional icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="phone-frame">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <span>9:41</span>
+            <div class="icons">
+                <span>📶</span>
+                <span>📡</span>
+                <span>🔋</span>
+            </div>
+        </div>
+
+        <!-- Chat Header -->
+        <div class="chat-header">
+            <a href="#" class="back-btn" onclick="history.back()">
+                <i class="fas fa-arrow-left"></i>
+            </a>
+            <div class="chat-avatar">
+                <i class="fas fa-user"></i>
+            </div>
+            <div class="chat-user-info">
+                <div class="chat-user-name">User 2 (Your Driver)</div>
+                <div class="chat-user-status">Currently Online</div>
+            </div>
+            <div class="chat-actions">
+                <i class="fas fa-phone"></i>
+                <i class="fas fa-video"></i>
+            </div>
+        </div>
+
+        <!-- Chat Body (This will grow to fill the space) -->
+        <div class="chat-body">
+
+            <!-- Driver Status Banner -->
+            <div class="driver-status-banner">
+                <span>Driver is on the way</span>
+                <span>5 min</span>
+            </div>
+
+            <!-- Timestamp -->
+            <div class="chat-timestamp">
+                <span>15 May 2025 11:43</span>
+            </div>
+
+            <!-- Incoming Message -->
+            <div class="chat-message incoming">
+                <div class="message-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="message-bubble">
+                    Hey bro, I'll be arriving a bit early today. Is that ok for you?
+                </div>
+            </div>
+
+            <!-- Outgoing Message -->
+            <div class="chat-message outgoing">
+                <div class="message-bubble">
+                    Sure, no problem.
+                </div>
+            </div>
+            
+            <!-- Incoming Message -->
+            <div class="chat-message incoming">
+                <div class="message-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="message-bubble">
+                    Cool, see you soon! 👍
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Chat Input Bar -->
+        <div class="chat-input-bar">
+            <input type="text" placeholder="Message...">
+            <div class="input-actions">
+                <i class="fas fa-microphone"></i>
+                <i class="far fa-smile"></i>
+                <i class="far fa-image"></i>
+            </div>
+        </div>
+
+        <!-- Home Indicator -->
+        <div class="home-indicator"></div>
+    </div>
+
+    <!-- We don't need JS for this static page, but you could add chat.js here -->
+    <!-- <script src="chat.js"></script> -->
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Wave - Ride In Progress</title>
+    <link rel="stylesheet" href="OR-arrive.css">
+</head>
+
+<body>
+    <div class="phone-frame">
+        <div class="status-bar">
+            <span>23:11</span>
+            <div class="icons">
+                <span>📶</span>
+                <span>📡</span>
+                <span>🔋</span>
+            </div>
+        </div>
+
+        <div class="map-header">
+            <button class="back-button" onclick="goBack()">←</button>
+            <img src="map.png" alt="Map" class="header-map">
+        </div>
+
+        <div class="content">
+            <div class="trip-details">
+                <div class="driver-name"></div>
+
+                <div class="trip-location" id="pickup-dropoff"></div>
+            </div>
+
+            <div class="action-buttons">
+                <div class="action-item" onclick="alert('Open Chat')">
+                    <div class="action-icon">💬</div>
+                    <span>Chat</span>
+                </div>
+                <div class="action-item" onclick="alert('Start Free Call')">
+                    <div class="action-icon">📞</div>
+                    <span>Free Call</span>
+                </div>
+                <div class="action-item" onclick="alert('Show More Options')">
+                    <div class="action-icon">•••</div>
+                    <span>More Actions</span>
+                </div>
+            </div>
+
+            <button class="arrived-button" onclick="notifyArrived()">Arrived</button>
+        </div>
+
+        <div class="bottom-nav">
+            <div class="nav-item active">
+                <div class="nav-icon">🏠</div>
+                <div class="nav-label">Home</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('reward')">
+                <div class="nav-icon">🎁</div>
+                <div class="nav-label">Reward</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('leaderboard')">
+                <div class="nav-icon">🏆</div>
+                <div class="nav-label">Leaderboard</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('social')">
+                <div class="nav-icon">🌐</div>
+                <div class="nav-label">Chat</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('profile')">
+                <div class="nav-icon">👤</div>
+                <div class="nav-label">Profile</div>
+            </div>
+        </div>
+
+        <div class="home-indicator"></div>
+    </div>
+
+    <script src="OR-arrive.js"></script>
+</body>
+
+</html>

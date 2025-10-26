@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaderboard</title>
+    <!-- Base styles (phone frame, bottom nav) -->
+    <link rel="stylesheet" href="home.css"> 
+    <!-- Leaderboard page specific styles -->
+    <link rel="stylesheet" href="leaderboard.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="phone-frame">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <span>9:41</span>
+            <div class="icons">
+                <span>📶</span>
+                <span>📡</span>
+                <span>🔋</span>
+            </div>
+        </div>
+
+        <!-- App Header -->
+        <div class="app-header leaderboard-header">
+            <h1 class="header-title">Leaderboard</h1>
+        </div>
+
+        <!-- Main Content Area -->
+        <div class="main-content leaderboard-content">
+            
+            <!-- Top Ranker Section -->
+            <section class="top-ranker">
+                <span class="rank-label">1st</span>
+                <div class="ranker-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <span class="rank-points">100pts</span>
+            </section>
+
+            <!-- Ranking List -->
+            <section class="ranking-list">
+                <!-- User 1 -->
+                <div class="rank-item">
+                    <span class="rank-number">1</span>
+                    <div class="user-avatar-container">
+                        <div class="user-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <span class="rank-medal gold"><i class="fas fa-medal"></i></span>
+                    </div>
+                    <span class="user-name">User 1</span>
+                    <span class="user-points">100pts</span>
+                </div>
+                <!-- User 2 -->
+                <div class="rank-item">
+                    <span class="rank-number">2</span>
+                    <div class="user-avatar-container">
+                        <div class="user-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <span class="rank-medal silver"><i class="fas fa-medal"></i></span>
+                    </div>
+                    <span class="user-name">User 2</span>
+                    <span class="user-points">89pts</span>
+                </div>
+                <!-- User 3 -->
+                <div class="rank-item">
+                    <span class="rank-number">3</span>
+                    <div class="user-avatar-container">
+                        <div class="user-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <span class="rank-medal bronze"><i class="fas fa-medal"></i></span>
+                    </div>
+                    <span class="user-name">User 3</span>
+                    <span class="user-points">80pts</span>
+                </div>
+                <!-- User 4 -->
+                <div class="rank-item">
+                    <span class="rank-number">4</span>
+                    <div class="user-avatar-container">
+                        <div class="user-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <!-- No medal for 4th -->
+                    </div>
+                    <span class="user-name">User 4</span>
+                    <span class="user-points">79pts</span>
+                </div>
+                <!-- User 5 -->
+                <div class="rank-item">
+                    <span class="rank-number">5</span>
+                    <div class="user-avatar-container">
+                        <div class="user-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <!-- No medal for 5th -->
+                    </div>
+                    <span class="user-name">User 5</span>
+                    <span class="user-points">76pts</span>
+                </div>
+
+            </section>
+        </div>
+
+        <!-- Bottom Navigation (Using Font Awesome Icons) -->
+       <div class="bottom-nav">
+            <div class="nav-item" onclick="navigateTo('home')">
+                <div class="nav-icon">🏠</div>
+                <div class="nav-label">Home</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('reward')">
+                <div class="nav-icon">🎁</div>
+                <div class="nav-label">Reward</div>
+            </div>
+            <div class="nav-item active" onclick="navigateTo('leaderboard')">
+                <div class="nav-icon">🏆</div>
+                <div class="nav-label">Leaderboard</div>
+            </div>
+            <div class="nav-item " onclick="navigateTo('social')">
+                <div class="nav-icon">🌐</div>
+                <div class="nav-label">Chat</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('profile')">
+                <div class="nav-icon">👤</div>
+                <div class="nav-label">Profile</div>
+            </div>
+        </div>
+
+
+        <div class="home-indicator"></div>
+    </div>
+
+    <script src="leaderboard.js"></script>
+</body>
+</html>

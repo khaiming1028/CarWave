@@ -1,0 +1,340 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.phone-frame {
+    width: 100%;
+    max-width: 375px;
+    background: #f9f3eb;
+    border-radius: 30px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    overflow: hidden;
+    position: relative;
+}
+
+.status-bar {
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.icons {
+    display: flex;
+    gap: 5px;
+}
+
+.header {
+    background: #f9f3eb;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.back-button {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.header-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #000;
+}
+
+.map-container {
+    width: 100%;
+    height: 230px;
+    position: relative;
+    overflow: hidden;
+    background: #e8f4f8;
+}
+
+.map-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.content {
+    background: white;
+    border-radius: 25px 25px 0 0;
+    margin-top: -15px;
+    padding: 25px 20px 20px;
+    min-height: calc(100vh - 320px);
+}
+
+.location-section {
+    background: #f9f9f9;
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.location-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 10px 0;
+}
+
+.location-item:first-child {
+    padding-top: 0;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 15px;
+    margin-bottom: 10px;
+}
+
+.location-icon {
+    font-size: 20px;
+    margin-top: 2px;
+}
+
+.location-details {
+    flex: 1;
+}
+
+.location-label {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 4px;
+    font-weight: 500;
+}
+
+.location-input {
+    font-size: 14px;
+    color: #000;
+    font-weight: 600;
+    background: none;
+    border: none;
+    width: 100%;
+    padding: 0;
+}
+
+.location-input:focus {
+    outline: none;
+}
+
+.tagline {
+    text-align: center;
+    color: #999;
+    font-size: 13px;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.datetime-section {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+}
+
+.datetime-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.datetime-icon {
+    font-size: 22px;
+}
+
+.datetime-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #000;
+}
+
+.datetime-controls {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.datetime-control {
+    flex: 1;
+    text-align: center;
+}
+
+.datetime-label {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.datetime-display {
+    background: #f9f9f9;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #000;
+    border: 2px solid #e0e0e0;
+    width: 100%;
+}
+
+.calendar {
+    background: #f9f9f9;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.calendar-month {
+    font-size: 14px;
+    font-weight: 600;
+    color: #000;
+}
+
+.calendar-nav {
+    display: flex;
+    gap: 15px;
+}
+
+.calendar-nav-btn {
+    background: none;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+}
+
+.calendar-day-label {
+    text-align: center;
+    font-size: 11px;
+    color: #999;
+    font-weight: 600;
+    padding: 5px 0;
+}
+
+.calendar-day {
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    color: #333;
+    transition: all 0.2s;
+}
+
+.calendar-day:hover {
+    background: #e0e0e0;
+}
+
+.calendar-day.empty {
+    cursor: default;
+}
+
+.calendar-day.empty:hover {
+    background: none;
+}
+
+.calendar-day.selected {
+    background: #4a3f6a;
+    color: white;
+    font-weight: 700;
+}
+
+.calendar-day.today {
+    border: 2px solid #ff9500;
+}
+
+.continue-button {
+    width: 100%;
+    padding: 16px;
+    background: #ff9500;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: transform 0.2s;
+}
+
+.continue-button:active {
+    transform: scale(0.98);
+}
+
+.bottom-nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: white;
+    padding: 12px 0 8px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.nav-item:active {
+    opacity: 0.6;
+}
+
+.nav-icon {
+    font-size: 22px;
+}
+
+.nav-label {
+    font-size: 10px;
+    color: #666;
+    font-weight: 500;
+}
+
+.nav-item.active .nav-label {
+    color: #000;
+    font-weight: 600;
+}
+
+.home-indicator {
+    width: 134px;
+    height: 5px;
+    background-color: #000;
+    border-radius: 100px;
+    margin: 12px auto 8px;
+}

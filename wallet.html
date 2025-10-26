@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarWave Wallet</title>
+    <link rel="stylesheet" href="wallet.css">
+</head>
+<body>
+    <div class="phone-frame">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <span>23:11</span>
+            <div class="icons">
+                <span>📶</span>
+                <span>📡</span>
+                <span>🔋</span>
+            </div>
+        </div>
+
+        <!-- Header -->
+        <div class="header">
+            <button class="back-btn" onclick="goBack()">
+                <span class="back-icon">←</span>
+            </button>
+            <h1 class="page-title">CarWave Wallet</h1>
+            <div class="header-spacer"></div>
+        </div>
+
+        <!-- Balance Section -->
+        <div class="balance-section">
+            <div class="balance-label">Balance</div>
+            <div class="balance-amount">RM 100.00</div>
+            
+            <div class="action-buttons">
+                <button class="btn btn-add" onclick="addMoney()">
+                    <span class="btn-icon">+</span>
+                    Add money
+                </button>
+            </div>
+        </div>
+
+        <!-- Recent Transaction -->
+        <div class="transaction-header">
+            <span class="transaction-title">Recent Transaction</span>
+            <button class="view-all-btn" onclick="viewAll()">
+                <span class="arrow">→</span>
+            </button>
+        </div>
+
+        <!-- Transaction List -->
+        <div class="transaction-list">
+            <div class="transaction-item">
+                <div class="transaction-icon car-icon">🚗</div>
+                <div class="transaction-details">
+                    <div class="transaction-name">Gurney Drive to Lotus Tanjung Tokong</div>
+                    <div class="transaction-date">2 Jun 2025, 06:07PM</div>
+                </div>
+                <div class="transaction-right">
+                    <div class="transaction-amount">RM3.00</div>
+                    <div class="transaction-points">+6 points</div>
+                </div>
+            </div>
+
+            <div class="transaction-item">
+                <div class="transaction-icon car-icon">🚗</div>
+                <div class="transaction-details">
+                    <div class="transaction-name">Guardian E-Gate to Empat Setawan * Bayan Lepas</div>
+                    <div class="transaction-date">1 Jun 2025, 12:38PM</div>
+                </div>
+                <div class="transaction-right">
+                    <div class="transaction-amount">RM5.00</div>
+                    <div class="transaction-points">+12 points</div>
+                </div>
+            </div>
+
+            <div class="transaction-item">
+                <div class="transaction-icon wallet-icon">💳</div>
+                <div class="transaction-details">
+                    <div class="transaction-name">Top-up to CarWave Wallet</div>
+                    <div class="transaction-date">1 Jun 2025, 12:38PM</div>
+                </div>
+                <div class="transaction-right">
+                    <div class="transaction-amount positive">RM92.00</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Navigation -->
+        <div class="bottom-nav">
+            <div class="nav-item active" onclick="navigateTo('home')">
+                <div class="nav-icon">🏠</div>
+                <div class="nav-label">Home</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('reward')">
+                <div class="nav-icon">🎁</div>
+                <div class="nav-label">Reward</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('leaderboard')">
+                <div class="nav-icon">🏆</div>
+                <div class="nav-label">Leaderboard</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('social')">
+                <div class="nav-icon">🌐</div>
+                <div class="nav-label">Chat</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('profile')">
+                <div class="nav-icon">👤</div>
+                <div class="nav-label">Profile</div>
+            </div>
+        </div>
+
+        <div class="home-indicator"></div>
+    </div>
+
+    <script src="wallet.js"></script>
+</body>
+</html>

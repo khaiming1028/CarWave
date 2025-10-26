@@ -1,0 +1,142 @@
+/* Variables assumed from home.css */
+:root {
+    --phone-frame-bg: #f9f3eb;
+    --card-background: #fff;
+    --primary-text: #000;
+    --secondary-text: #666;
+    --border-color: #f0f0f0;
+    --leaderboard-top-bg: #f0f0f0; /* Light gray for top ranker */
+    --gold: #FFD700;
+    --silver: #C0C0C0;
+    --bronze: #CD7F32;
+}
+
+/* Page Header */
+.app-header.leaderboard-header {
+    background: var(--phone-frame-bg);
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.header-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--primary-text);
+}
+
+/* Main Content Area */
+.main-content.leaderboard-content {
+    padding: 0; /* Remove padding to let sections go edge-to-edge */
+    background-color: var(--card-background);
+    min-height: auto;
+}
+
+/* Top Ranker Section */
+.top-ranker {
+    background-color: var(--leaderboard-top-bg);
+    padding: 30px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.rank-label, .rank-points {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--primary-text);
+}
+
+.ranker-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    color: var(--card-background);
+}
+
+/* Ranking List */
+.ranking-list {
+    padding: 10px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.rank-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.rank-item:last-child {
+    border-bottom: none;
+}
+
+.rank-number {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--primary-text);
+    width: 30px; /* Align numbers */
+}
+
+.user-avatar-container {
+    position: relative;
+    margin-right: 15px;
+}
+
+.user-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    color: var(--secondary-text);
+}
+
+.rank-medal {
+    position: absolute;
+    bottom: -2px;
+    right: -2px;
+    font-size: 16px;
+    background: white;
+    border-radius: 50%;
+    padding: 2px;
+}
+.rank-medal.gold { color: var(--gold); }
+.rank-medal.silver { color: var(--silver); }
+.rank-medal.bronze { color: var(--bronze); }
+
+
+.user-name {
+    flex-grow: 1;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--primary-text);
+}
+
+.user-points {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--primary-text);
+}
+
+/* Nav Icons (using Font Awesome) */
+.nav-icon {
+    font-size: 22px;
+    color: var(--secondary-text); /* Inactive icon color */
+}
+
+.nav-item.active .nav-icon {
+    color: var(--primary-text); /* Active icon color */
+}

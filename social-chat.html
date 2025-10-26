@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social - Chats</title>
+    <!-- Base styles (phone frame, bottom nav) -->
+    <link rel="stylesheet" href="home.css"> 
+    <!-- Social page specific styles -->
+    <link rel="stylesheet" href="social.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="phone-frame">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <span>9:41</span>
+            <div class="icons">
+                <span>📶</span>
+                <span>📡</span>
+                <span>🔋</span>
+            </div>
+        </div>
+
+        <!-- App Header -->
+        <div class="app-header social-header">
+            <h1 class="header-title">Social</h1>
+        </div>
+
+        <!-- Main Content Area -->
+        <div class="main-content social-content">
+            
+            <!-- Search Bar -->
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search friends">
+            </div>
+
+            <!-- Social Tab Navigation -->
+            <nav class="social-tab-nav">
+                <a href="social-chat.html" class="tab-item active">Chats</a>
+                <a href="social.html" class="tab-item">Groups</a>
+                <a href="social-communities.html" class="tab-item">Communities</a>
+            </nav>
+
+            <!-- Content List: Chats -->
+            <section class="content-list">
+                <div class="list-item">
+                    <div class="item-avatar user">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <a href="chat.html">
+                    <div class="item-details">
+                        <div class="item-title">User 2 (Your Driver)</div>
+                        <div class="item-subtitle online">
+                            <i class="fas fa-circle"></i> Currently Online
+                        </div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Bottom Navigation -->
+        <div class="bottom-nav">
+            <div class="nav-item" onclick="navigateTo('home')">
+                <div class="nav-icon">🏠</div>
+                <div class="nav-label">Home</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('reward')">
+                <div class="nav-icon">🎁</div>
+                <div class="nav-label">Reward</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('leaderboard')">
+                <div class="nav-icon">🏆</div>
+                <div class="nav-label">Leaderboard</div>
+            </div>
+            <div class="nav-item active" onclick="navigateTo('social')">
+                <div class="nav-icon">🌐</div>
+                <div class="nav-label">Chat</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('profile')">
+                <div class="nav-icon">👤</div>
+                <div class="nav-label">Profile</div>
+            </div>
+        </div>
+
+        <div class="home-indicator"></div>
+    </div>
+
+    <script src="social.js"></script>
+</body>
+</html>

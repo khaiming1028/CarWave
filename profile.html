@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile</title>
+    <link rel="stylesheet" href="home.css"> 
+    <link rel="stylesheet" href="profile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="phone-frame">
+        <div class="status-bar">
+            <span>23:11</span>
+            <div class="icons">
+                <span>📶</span>
+                <span>📡</span>
+                <span>🔋</span>
+            </div>
+        </div>
+
+        <div class="main-content profile-content">
+            
+            <section class="profile-header-section">
+                <div class="user-details-row">
+                    <div class="avatar-placeholder">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="user-text-info">
+                        <div class="user-name">User Name</div>
+                        <div class="user-id">
+                            ID: <span id="user-id-value">0123456789</span>
+                            <button class="copy-btn" onclick="copyUserId()">
+                                <i class="far fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <button class="edit-btn">Edit Profile</button>
+            </section>
+
+            <section class="stats-section">
+                <div class="stat-card points">
+                    <div class="stat-value">51 <span class="unit">pts</span></div>
+                    <div class="stat-label">
+                        <i class="fas fa-star"></i> Points
+                    </div>
+                </div>
+                <div class="stat-card co2">
+                    <div class="stat-value">100 <span class="unit">kg</span></div>
+                    <div class="stat-label">
+                        <span class="co2-symbol">CO₂</span> Saved Offset
+                    </div>
+                </div>
+            </section>
+
+          <section class="badges-section">
+                <div class="badges-title-row">
+                    <span class="transactions-title">Badges</span>
+                </div>
+                <div class="badge-list">
+                    <div class="badge-item">
+                        <i class="fas fa-medal badge-icon champion"></i>
+                        <div class="badge-name">Champion</div>
+                    </div>
+                    <div class="badge-item">
+                        <i class="fas fa-medal badge-icon first-runner-up"></i>
+                        <div class="badge-name">1st runner up</div>
+                    </div>
+                    <div class="badge-item">
+                        <i class="fas fa-medal badge-icon second-runner-up"></i>
+                        <div class="badge-name">2nd runner up</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="menu-list-section">
+                <a href="#" class="menu-item">
+                    <div class="item-left">
+                        <i class="fas fa-info-circle info-icon"></i>
+                        <span>Profile Info</span>
+                    </div>
+                    <i class="fas fa-chevron-right"></i>
+                </a>
+                <a href="ride_history.html" class="menu-item">
+                    <div class="item-left">
+                        <i class="fas fa-history history-icon"></i>
+                        <span>Ride History</span>
+                    </div>
+                    <i class="fas fa-chevron-right"></i>
+                </a>
+                <a href="#" class="menu-item">
+                    <div class="item-left">
+                        <i class="fas fa-gift reward-icon"></i>
+                        <span>My Reward</span>
+                    </div>
+                    <i class="fas fa-chevron-right"></i>
+                </a>
+                <a href="#" class="menu-item">
+                    <div class="item-left">
+                        <i class="fas fa-address-card subscription-icon"></i>
+                        <span>Subscription</span>
+                    </div>
+                    <i class="fas fa-chevron-right"></i>
+                </a>
+                <a href="#" class="menu-item">
+                    <div class="item-left">
+                        <i class="fas fa-cog settings-icon"></i>
+                        <span>Settings</span>
+                    </div>
+                    <i class="fas fa-chevron-right"></i>
+                </a>
+            </section>
+        </div>
+
+        <div class="bottom-nav">
+            <div class="nav-item" onclick="navigateTo('home')">
+                <div class="nav-icon">🏠</div>
+                <div class="nav-label">Home</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('reward')">
+                <div class="nav-icon">🎁</div>
+                <div class="nav-label">Reward</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('leaderboard')">
+                <div class="nav-icon">🏆</div>
+                <div class="nav-label">Leaderboard</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('social')">
+                <div class="nav-icon">🌐</div>
+                <div class="nav-label">Chat</div>
+            </div>
+            <div class="nav-item active" onclick="navigateTo('profile')">
+                <div class="nav-icon">👤</div>
+                <div class="nav-label">Profile</div>
+            </div>
+        </div>
+
+        <div class="home-indicator"></div>
+    </div>
+
+    <script src="profile.js"></script>
+    </body>
+</html>

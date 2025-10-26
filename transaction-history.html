@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction History</title>
+    <link rel="stylesheet" href="transaction-history.css">
+</head>
+<body>
+    <div class="phone-frame">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <span>23:11</span>
+            <div class="icons">
+                <span>📶</span>
+                <span>📡</span>
+                <span>🔋</span>
+            </div>
+        </div>
+
+        <!-- Header -->
+        <div class="header">
+            <button class="back-btn" onclick="goBack()">
+                <span class="back-icon">←</span>
+            </button>
+            <h1 class="page-title">Transaction History</h1>
+            <div class="header-spacer"></div>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="filter-tabs">
+            <button class="tab-btn active" onclick="filterTransactions('all')">All</button>
+            <button class="tab-btn" onclick="filterTransactions('rides')">Rides</button>
+            <button class="tab-btn" onclick="filterTransactions('topup')">Top Up</button>
+        </div>
+
+        <!-- Transaction List -->
+        <div class="transaction-container">
+            <div class="transaction-list">
+                <!-- June 2025 -->
+                <div class="date-section">
+                    <div class="date-header">June 2025</div>
+                    
+                    <div class="transaction-item">
+                        <div class="transaction-icon car-icon">🚗</div>
+                        <div class="transaction-details">
+                            <div class="transaction-name">Gurney Drive to Lotus Tanjung Tokong</div>
+                            <div class="transaction-date">2 Jun 2025, 06:07PM</div>
+                        </div>
+                        <div class="transaction-right">
+                            <div class="transaction-amount">-RM3.00</div>
+                            <div class="transaction-points">+6 points</div>
+                        </div>
+                    </div>
+
+                    <div class="transaction-item">
+                        <div class="transaction-icon car-icon">🚗</div>
+                        <div class="transaction-details">
+                            <div class="transaction-name">Guardian E-Gate to Empat Setawan * Bayan Lepas</div>
+                            <div class="transaction-date">1 Jun 2025, 12:38PM</div>
+                        </div>
+                        <div class="transaction-right">
+                            <div class="transaction-amount">-RM5.00</div>
+                            <div class="transaction-points">+12 points</div>
+                        </div>
+                    </div>
+
+                    <div class="transaction-item">
+                        <div class="transaction-icon wallet-icon">💳</div>
+                        <div class="transaction-details">
+                            <div class="transaction-name">Top-up to CarWave Wallet</div>
+                            <div class="transaction-date">1 Jun 2025, 12:38PM</div>
+                        </div>
+                        <div class="transaction-right">
+                            <div class="transaction-amount positive">+RM92.00</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- May 2025 -->
+                <div class="date-section">
+                    <div class="date-header">May 2025</div>
+                    
+                    <div class="transaction-item">
+                        <div class="transaction-icon car-icon">🚗</div>
+                        <div class="transaction-details">
+                            <div class="transaction-name">Queensbay Mall to Penang Airport</div>
+                            <div class="transaction-date">28 May 2025, 03:45PM</div>
+                        </div>
+                        <div class="transaction-right">
+                            <div class="transaction-amount">-RM25.00</div>
+                            <div class="transaction-points">+50 points</div>
+                        </div>
+                    </div>
+
+                    <div class="transaction-item">
+                        <div class="transaction-icon wallet-icon">💳</div>
+                        <div class="transaction-details">
+                            <div class="transaction-name">Top-up to CarWave Wallet</div>
+                            <div class="transaction-date">27 May 2025, 10:20AM</div>
+                        </div>
+                        <div class="transaction-right">
+                            <div class="transaction-amount positive">+RM50.00</div>
+                        </div>
+                    </div>
+
+                    <div class="transaction-item">
+                        <div class="transaction-icon car-icon">🚗</div>
+                        <div class="transaction-details">
+                            <div class="transaction-name">Georgetown to Tanjung Bungah</div>
+                            <div class="transaction-date">25 May 2025, 08:15AM</div>
+                        </div>
+                        <div class="transaction-right">
+                            <div class="transaction-amount">-RM8.00</div>
+                            <div class="transaction-points">+16 points</div>
+                        </div>
+                    </div>
+
+                    <div class="transaction-item">
+                        <div class="transaction-icon car-icon">🚗</div>
+                        <div class="transaction-details">
+                            <div class="transaction-name">KOMTAR to Gurney Plaza</div>
+                            <div class="transaction-date">22 May 2025, 02:30PM</div>
+                        </div>
+                        <div class="transaction-right">
+                            <div class="transaction-amount">-RM6.50</div>
+                            <div class="transaction-points">+13 points</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- April 2025 -->
+                <div class="date-section">
+                    <div class="date-header">April 2025</div>
+                    
+                    <div class="transaction-item">
+                        <div class="transaction-icon wallet-icon">💳</div>
+                        <div class="transaction-details">
+                            <div class="transaction-name">Top-up to CarWave Wallet</div>
+                            <div class="transaction-date">30 Apr 2025, 11:45AM</div>
+                        </div>
+                        <div class="transaction-right">
+                            <div class="transaction-amount positive">+RM100.00</div>
+                        </div>
+                    </div>
+
+                    <div class="transaction-item">
+                        <div class="transaction-icon car-icon">🚗</div>
+                        <div class="transaction-details">
+                            <div class="transaction-name">Bayan Lepas to Penang Bridge</div>
+                            <div class="transaction-date">28 Apr 2025, 07:00AM</div>
+                        </div>
+                        <div class="transaction-right">
+                            <div class="transaction-amount">-RM12.00</div>
+                            <div class="transaction-points">+24 points</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Navigation -->
+        <div class="bottom-nav">
+            <div class="nav-item active" onclick="navigateTo('home')">
+                <div class="nav-icon">🏠</div>
+                <div class="nav-label">Home</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('reward')">
+                <div class="nav-icon">🎁</div>
+                <div class="nav-label">Reward</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('leaderboard')">
+                <div class="nav-icon">🏆</div>
+                <div class="nav-label">Leaderboard</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('social')">
+                <div class="nav-icon">🌐</div>
+                <div class="nav-label">Chat</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('profile')">
+                <div class="nav-icon">👤</div>
+                <div class="nav-label">Profile</div>
+            </div>
+        </div>
+
+        <div class="home-indicator"></div>
+    </div>
+
+    <script src="transaction-history.js"></script>
+</body>
+</html>

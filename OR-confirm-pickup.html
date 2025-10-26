@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Wave - Confirm Pickup</title>
+    <link rel="stylesheet" href="OR-confirm-pickup.css">
+</head>
+<body>
+    <div class="phone-frame">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <span>23:11</span>
+            <div class="icons">
+                <span>📶</span>
+                <span>📡</span>
+                <span>🔋</span>
+            </div>
+        </div>
+
+        <!-- Header with Map -->
+        <div class="map-header">
+            <button class="back-button" onclick="goBack()">←</button>
+            <img src="map.png" alt="Map" class="header-map">
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+            <!-- Driver Profile -->
+            <div class="driver-profile">
+                <div class="driver-avatar-large">👤</div>
+                <div class="driver-details">
+                    <div class="driver-name">User B</div>
+                    <div class="driver-rating">⭐ 4.9</div>
+                </div>
+            </div>
+
+            <!-- Driver Bio -->
+            <div class="info-section">
+                <div class="info-label">Bio:</div>
+                <div class="info-value">Busy everyday!</div>
+            </div>
+
+            <!-- Commission Info -->
+            <div class="info-section">
+                <div class="info-label2">Net Commission: RM 2.00</div>
+                <div class="info-sublabel">Earn Point after pick-up: 15pts</div>
+            </div>
+
+            <!-- Confirm Button -->
+            <button class="confirm-button" onclick="confirmPickup()">Confirm Pick-up</button>
+        </div>
+
+        <!-- Bottom Navigation -->
+        <div class="bottom-nav">
+            <div class="nav-item active">
+                <div class="nav-icon">🏠</div>
+                <div class="nav-label">Home</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('reward')">
+                <div class="nav-icon">🎁</div>
+                <div class="nav-label">Reward</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('leaderboard')">
+                <div class="nav-icon">🏆</div>
+                <div class="nav-label">Leaderboard</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('social')">
+                <div class="nav-icon">🌐</div>
+                <div class="nav-label">Chat</div>
+            </div>
+            <div class="nav-item" onclick="navigateTo('profile')">
+                <div class="nav-icon">👤</div>
+                <div class="nav-label">Profile</div>
+            </div>
+        </div>
+
+        <div class="home-indicator"></div>
+    </div>
+
+    <script src="OR-confirm-pickup.js"></script>
+</body>
+</html>
